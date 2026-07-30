@@ -1,7 +1,4 @@
 # -*- coding: utf-8 -*-
-import sys, io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
-
 """
 LiveDub Enterprise - Audio Pipeline Test
 -----------------------------------------
@@ -11,12 +8,14 @@ and prints the full translation results.
 """
 
 import asyncio
+import io
 import json
+import os
 import subprocess
 import sys
 import time
-import struct
-import os
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 AUDIO_FILE = r"C:\users\bit\OneDrive\Documents\Sound Recordings\Recording.m4a"
 WS_URL = "ws://localhost:8000/ws/live"
@@ -86,11 +85,8 @@ async def stream_audio_to_ws(pcm_data: bytes):
                 total_latency += elapsed
 
                 data = json.loads(raw)
-                src  = data.get("source_text", "")[:28]
-                tgt  = data.get("translated_text", "")[:28]
-                lat  = data.get("latency_ms", 0)
-                wer  = data.get("evaluation", {}).get("wer", "—")
-                rtf  = data.get("evaluation", {}).get("rtf", "—")
+                src = data.get("source_text", "")[:28]
+                tgt = data.get("translated_text", "")[:28]
 
                 print(f"  #{idx+1:<5} {src:<30} {tgt:<30}  {elapsed:.1f}ms")
                 results.append(data)
@@ -100,7 +96,7 @@ async def stream_audio_to_ws(pcm_data: bytes):
         return results
 
     print("─" * 72)
-    print(f"\n✅ Pipeline Test Complete")
+    print("\n Pipeline Test Complete")
     print(f"   Chunks processed  : {len(results)} / {total}")
     print(f"   Avg chunk latency : {total_latency / max(len(results),1):.1f} ms")
     print(f"   Total audio sent  : {total * CHUNK_MS / 1000:.1f}s")
@@ -108,7 +104,7 @@ async def stream_audio_to_ws(pcm_data: bytes):
     if results:
         last = results[-1]
         ev = last.get("evaluation", {})
-        print(f"\n-- Last Chunk Evaluation ----------------------------------------")
+        print("\n-- Last Chunk Evaluation ----------------------------------------")
         print(f"   Source text    : {last.get('source_text', '')}")
         print(f"   Translated     : {last.get('translated_text', '')}")
         print(f"   Pipeline ms    : {last.get('latency_ms', 0):.2f}")

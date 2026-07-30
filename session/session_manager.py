@@ -1,9 +1,9 @@
-import json
 import time
 from typing import Any, Dict, List, Optional
 
 from events.event_bus import EventBus
 from language.language_manager import LanguageManager
+
 from .conversation_memory import ConversationMemory
 from .participant_metadata import ParticipantMetadata
 from .speaker_state import SpeakerState
@@ -59,7 +59,7 @@ class SessionState:
         """Generates readable Markdown transcript."""
         pair = self.language_manager.current_pair()
         lines = [
-            f"# LiveDub Enterprise — Session Transcript",
+            "# LiveDub Enterprise — Session Transcript",
             f"**Session ID:** `{self.session_id}` | **Room:** `{self.room_name}`",
             f"**Direction:** {pair.direction} | **Mode:** `{self.language_manager.session_mode}`",
             f"**Exported At:** `{time.strftime('%Y-%m-%d %H:%M:%S')}`",
@@ -83,7 +83,7 @@ class SessionState:
         """Generates performance and evaluation metrics export."""
         latencies = [c.get("latency_ms", 0.0) for c in self.chunk_trace]
         avg_lat = sum(latencies) / len(latencies) if latencies else 0.0
-        
+
         return {
             "session_id": self.session_id,
             "total_chunks": len(self.chunk_trace),

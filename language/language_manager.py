@@ -1,7 +1,7 @@
 import json
 import os
 import time
-from typing import Any, Dict, List, Literal, Optional, Tuple
+from typing import Any, Dict, List, Literal, Optional
 
 from .language_pair import LanguagePair
 
@@ -52,7 +52,7 @@ class LanguageManager:
                 "voice_profiles": [],
                 "feature_flags": {},
             }
-        
+
         self.language_map = {lang["code"]: lang for lang in self.config.get("languages", [])}
 
     def _record_timeline_event(self, event_type: str, reason: str) -> None:

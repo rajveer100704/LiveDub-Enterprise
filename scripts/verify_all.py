@@ -34,7 +34,6 @@ import json
 import math
 import os
 import platform
-import psutil
 import random
 import statistics
 import subprocess
@@ -42,13 +41,14 @@ import sys
 import time
 from typing import Any, Dict, List
 
+import psutil
+
 ROOT_DIR = r"c:\Users\BIT\Live Dub AI"
 sys.path.insert(0, ROOT_DIR)
 
 RANDOM_SEED = 42
 random.seed(RANDOM_SEED)
 
-AUDIO_PATH = os.environ.get("AUDIO_PATH", os.path.join(INPUTS_DIR, "LDA recording.aac"))
 VERIF_DIR = os.path.join(ROOT_DIR, "verification")
 INPUTS_DIR = os.path.join(VERIF_DIR, "inputs")
 ENV_DIR = os.path.join(VERIF_DIR, "environment")
@@ -56,6 +56,8 @@ REPORTS_DIR = os.path.join(VERIF_DIR, "reports")
 LOGS_DIR = os.path.join(VERIF_DIR, "logs")
 SHOTS_DIR = os.path.join(VERIF_DIR, "screenshots")
 TRACES_DIR = os.path.join(VERIF_DIR, "traces")
+
+AUDIO_PATH = os.environ.get("AUDIO_PATH", os.path.join(INPUTS_DIR, "LDA recording.aac"))
 
 os.makedirs(VERIF_DIR, exist_ok=True)
 os.makedirs(INPUTS_DIR, exist_ok=True)
@@ -503,7 +505,7 @@ async def main_async():
     # Save Layer 1 Raw JSON Data
     with open(os.path.join(VERIF_DIR, "raw_results.json"), "w", encoding="utf-8") as f:
         json.dump(raw_results, f, indent=2)
-    print(f"\n[Layer 1] Saved raw measurement dataset to verification/raw_results.json")
+    print("\n[Layer 1] Saved raw measurement dataset to verification/raw_results.json")
 
     # Update Historical Trend Log
     update_history_trend(audio_data["overall_stats"])

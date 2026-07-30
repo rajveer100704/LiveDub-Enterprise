@@ -3,7 +3,6 @@ from typing import Any, AsyncGenerator, Dict
 
 from .base import BaseProvider
 
-
 # Realistic per-language translation table (Hindi source)
 _TRANSLATIONS: dict = {
     # target_lang -> (source_text, translated_text)

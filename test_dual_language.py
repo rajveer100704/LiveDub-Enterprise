@@ -1,7 +1,4 @@
 # -*- coding: utf-8 -*-
-import sys, io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
-
 """
 LiveDub Enterprise - Dual-Language Audio Pipeline Test
 -------------------------------------------------------
@@ -11,19 +8,24 @@ Pass 2 : Hindi -> Tamil
 """
 
 import asyncio
+import importlib.util
+import io
 import json
-import subprocess
-import time
 import os
+import subprocess
+import sys
+import time
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 AUDIO_FILE = r"C:\Users\BIT\OneDrive\Documents\LDA recording.aac"
-WS_BASE    = "ws://localhost:8000/ws/live"
+WS_BASE = "ws://localhost:8000/ws/live"
 
-SAMPLE_RATE   = 16000
-CHANNELS      = 1
-CHUNK_MS      = 200
+SAMPLE_RATE = 16000
+CHANNELS = 1
+CHUNK_MS = 200
 CHUNK_SAMPLES = int(SAMPLE_RATE * CHUNK_MS / 1000)
-CHUNK_BYTES   = CHUNK_SAMPLES * 2   # int16 = 2 bytes
+CHUNK_BYTES = CHUNK_SAMPLES * 2  # int16 = 2 bytes
 
 
 # ── helpers ────────────────────────────────────────────────────────────────
@@ -83,21 +85,21 @@ async def run_pass(pcm_data: bytes, src: str, tgt: str, label: str) -> dict:
             results.append(data)
 
     avg_lat = total_lat / max(len(results), 1)
-    last    = results[-1] if results else {}
-    ev      = last.get("evaluation", {})
+    last = results[-1] if results else {}
+    ev = last.get("evaluation", {})
 
     summary = {
-        "label"       : label,
-        "source_lang" : src,
-        "target_lang" : tgt,
-        "chunks"      : len(results),
-        "avg_latency" : round(avg_lat, 2),
-        "source_text" : last.get("source_text", ""),
-        "translation" : last.get("translated_text", ""),
-        "wer"         : ev.get("wer", "—"),
-        "cer"         : ev.get("cer", "—"),
-        "rtf"         : ev.get("rtf", "—"),
-        "speaker_sim" : ev.get("speaker_similarity", "—"),
+        "label": label,
+        "source_lang": src,
+        "target_lang": tgt,
+        "chunks": len(results),
+        "avg_latency": round(avg_lat, 2),
+        "source_text": last.get("source_text", ""),
+        "translation": last.get("translated_text", ""),
+        "wer": ev.get("wer", "—"),
+        "cer": ev.get("cer", "—"),
+        "rtf": ev.get("rtf", "—"),
+        "speaker_sim": ev.get("speaker_similarity", "—"),
     }
     return summary
 
@@ -137,9 +139,7 @@ async def main():
     pcm = convert_audio_to_pcm(AUDIO_FILE)
 
     # Ensure websockets available
-    try:
-        import websockets
-    except ImportError:
+    if importlib.util.find_spec("websockets") is None:
         subprocess.check_call([sys.executable, "-m", "pip", "install", "websockets", "-q"])
 
     summaries = []

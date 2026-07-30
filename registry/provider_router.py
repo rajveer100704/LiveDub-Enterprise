@@ -1,4 +1,4 @@
-from typing import Any, Dict, List, Optional, Tuple, Type
+from typing import Dict, List, Optional, Tuple, Type
 
 from providers.base import BaseProvider
 from providers.capabilities import ProviderCapabilities

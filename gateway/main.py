@@ -1,8 +1,9 @@
 import json
 import os
-from fastapi import FastAPI, HTTPException, Query, WebSocket, WebSocketDisconnect
+
+from fastapi import FastAPI, Query, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse, StreamingResponse
+from fastapi.responses import JSONResponse, PlainTextResponse, StreamingResponse
 
 from agents.supervisor import SupervisorAgent
 from providers.mock_provider import MockProvider
