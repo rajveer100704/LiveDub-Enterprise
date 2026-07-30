@@ -11,12 +11,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
 
-    - name: Set up Python 3.10
-      uses: actions/setup-python@v4
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v5
       with:
-        python-version: "3.10"
+        python-version: "3.11"
 
     - name: Install Dependencies
       run: |
@@ -26,15 +26,15 @@ jobs:
 
     - name: Run Ruff Linter
       run: |
-        ruff check . || true
+        ruff check .
 
     - name: Run Type Checking
       run: |
-        mypy gateway/ services/ audio/ session/ tasks/ agents/ --ignore-missing-imports || true
+        mypy gateway/ services/ audio/ session/ tasks/ agents/ --ignore-missing-imports
 
     - name: Run Security Audit
       run: |
-        bandit -r gateway/ services/ tasks/ agents/ -s B101 || true
+        bandit -r gateway/ services/ tasks/ agents/ -s B101
 
     - name: Run Pytest Suite
       run: |

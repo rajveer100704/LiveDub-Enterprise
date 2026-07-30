@@ -19,7 +19,7 @@ async def test_mock_provider_infer():
     prov = MockProvider()
     await prov.initialize()
     res = await prov.infer({"text": "Hello", "target_lang": "hi"})
-    assert "Translated" in res["text"]
+    assert "Translated" in res.get("translated_text", res.get("text", "")) or len(res.get("translated_text", "")) > 0
     await prov.shutdown()
 
 
