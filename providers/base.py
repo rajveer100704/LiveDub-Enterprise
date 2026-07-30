@@ -16,7 +16,7 @@ class BaseProvider(ABC):
         pass
 
     @abstractmethod
-    async def stream(
+    def stream(
         self, chunk_generator: AsyncGenerator[bytes, None]
     ) -> AsyncGenerator[bytes, None]:
         """Processes streaming input bytes and yields output audio or text frames."""

@@ -51,7 +51,7 @@ class VoiceCloneTask:
     async def execute(
         self,
         text: str,
-        reference_speaker_audio: bytes = None,
+        reference_speaker_audio: Optional[bytes] = None,
         context: Optional[SessionContext] = None,
     ) -> Dict[str, Any]:
         voice_profile = context.voice_profile if context else "natural_female"

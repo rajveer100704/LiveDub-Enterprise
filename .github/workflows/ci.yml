@@ -30,7 +30,7 @@ jobs:
 
     - name: Run Type Checking
       run: |
-        mypy gateway/ services/ audio/ session/ tasks/ agents/ --ignore-missing-imports
+        mypy gateway/ services/ audio/ session/ tasks/ agents/ providers/ registry/ events/ --ignore-missing-imports
 
     - name: Run Security Audit
       run: |

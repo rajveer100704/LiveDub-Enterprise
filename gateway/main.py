@@ -1,5 +1,6 @@
 import json
 import os
+from typing import Literal, cast
 
 from fastapi import FastAPI, Query, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
@@ -175,7 +176,8 @@ async def live_stream_ws(
                     if msg_type == "language_update":
                         src_lang = payload.get("source")
                         tgt_langs = payload.get("targets", [payload.get("target", "en")])
-                        src_mode = "auto" if src_lang in [None, "auto"] else "manual"
+                        src_mode_str = "auto" if src_lang in [None, "auto"] else "manual"
+                        src_mode = cast(Literal["auto", "manual"], src_mode_str)
                         voice = payload.get("voice")
                         reason = payload.get("reason", "user_request")
 

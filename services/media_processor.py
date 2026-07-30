@@ -1,13 +1,13 @@
 import asyncio
 import os
 import tempfile
-from typing import Any, Dict
+from typing import Any, Dict, Optional
 
 
 class MediaProcessor:
     """FFmpeg and PyAV batch video dubbing processor."""
 
-    def __init__(self, temp_dir: str = None):
+    def __init__(self, temp_dir: Optional[str] = None):
         self.temp_dir = temp_dir or os.path.join(tempfile.gettempdir(), "livedub")
         os.makedirs(self.temp_dir, exist_ok=True)
 
