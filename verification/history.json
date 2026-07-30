@@ -1,0 +1,22 @@
+[
+  {
+    "benchmark_version": "v4.2",
+    "timestamp": "2026-07-30 20:22:46 UTC",
+    "sample_count": 152,
+    "mean_latency_ms": 217.51,
+    "p50_latency_ms": 216.07,
+    "p95_latency_ms": 232.07,
+    "e2e_ws_rtf": 1.088,
+    "inference_only_rtf": 0.239
+  },
+  {
+    "benchmark_version": "v4.3",
+    "timestamp": "2026-07-30 21:51:45 UTC",
+    "sample_count": 152,
+    "mean_latency_ms": 219.43,
+    "p50_latency_ms": 217.07,
+    "p95_latency_ms": 225.27,
+    "e2e_ws_rtf": 1.097,
+    "inference_only_rtf": 0.241
+  }
+]

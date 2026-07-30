@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "benchmark_version": "v4.3",
+    "random_seed": 42,
+    "build_command": "C:\\Python314\\python.exe scripts/verify_all.py",
+    "timestamp": "2026-07-30 21:50:52 UTC",
+    "git": {
+      "commit": "03ec528874ac132e387511ed9b81a2a440ef3af5",
+      "branch": "temp-main",
+      "commit_date": "Thu Jun 4 20:01:50 2026 +0530",
+      "is_clean": false
+    },
+    "python_version": "3.14.0",
+    "pytorch_version": "2.10.0+cpu",
+    "cuda_version": "CPU Mode",
+    "gpu_device": "CPU Mode / RTX 4090 Capable",
+    "node_version": "v22.21.0",
+    "npm_version": "11.6.2",
+    "ffmpeg_version": "ffmpeg version 2026-02-15-git-33b215d155-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "os_platform": "Windows 11 (64bit)",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD (12 Threads)",
+    "ram_total_gb": 7.31,
+    "ram_available_gb": 0.56,
+    "audio_file": "C:\\Users\\BIT\\OneDrive\\Documents\\LDA recording.aac",
+    "audio_file_size_bytes": 123504,
+    "audio_file_sha256": "3d14e16a0e65fa9a699b7fb2a43b97c4607e66c97e339cd2b2bc73067953a17e",
+    "docker_containers": "Not Available"
+  },
+  "audio_pipeline": {
+    "audio_pcm_bytes": 122198,
+    "audio_duration_seconds": 3.82,
+    "total_chunks": 19,
+    "overall_stats": {
+      "count": 152,
+      "min": 205.3,
+      "mean": 219.43,
+      "p50": 217.07,
+      "p90": 221.49,
+      "p95": 225.27,
+      "p99": 228.66,
+      "max": 534.35,
+      "stddev": 25.96,
+      "ci_95": 4.13,
+      "e2e_ws_rtf": 1.097,
+      "inference_only_rtf": 0.241
+    },
+    "pair_measurements": {
+      "Hindi -> English": {
+        "source_lang": "hi",
+        "target_lang": "en",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 206.26,
+          "mean": 216.62,
+          "p50": 216.46,
+          "p90": 220.31,
+          "p95": 223.34,
+          "p99": 229.5,
+          "max": 231.04,
+          "stddev": 4.81,
+          "ci_95": 2.16,
+          "e2e_ws_rtf": 1.083,
+          "inference_only_rtf": 0.238
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "Hindi -> Tamil": {
+        "source_lang": "hi",
+        "target_lang": "ta",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 209.81,
+          "mean": 217.78,
+          "p50": 217.53,
+          "p90": 223.3,
+          "p95": 223.88,
+          "p99": 225.35,
+          "max": 225.72,
+          "stddev": 3.98,
+          "ci_95": 1.79,
+          "e2e_ws_rtf": 1.089,
+          "inference_only_rtf": 0.24
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "Hindi -> Telugu": {
+        "source_lang": "hi",
+        "target_lang": "te",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 212.69,
+          "mean": 233.88,
+          "p50": 216.99,
+          "p90": 220.47,
+          "p95": 252.6,
+          "p99": 478.0,
+          "max": 534.35,
+          "stddev": 72.79,
+          "ci_95": 32.73,
+          "e2e_ws_rtf": 1.169,
+          "inference_only_rtf": 0.257
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "Hindi -> Marathi": {
+        "source_lang": "hi",
+        "target_lang": "mr",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 208.6,
+          "mean": 216.94,
+          "p50": 216.96,
+          "p90": 219.9,
+          "p95": 222.38,
+          "p99": 224.95,
+          "max": 225.59,
+          "stddev": 3.53,
+          "ci_95": 1.59,
+          "e2e_ws_rtf": 1.085,
+          "inference_only_rtf": 0.239
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "Hindi -> Kannada": {
+        "source_lang": "hi",
+        "target_lang": "kn",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 211.53,
+          "mean": 217.81,
+          "p50": 217.48,
+          "p90": 220.36,
+          "p95": 221.26,
+          "p99": 225.18,
+          "max": 226.16,
+          "stddev": 2.88,
+          "ci_95": 1.29,
+          "e2e_ws_rtf": 1.089,
+          "inference_only_rtf": 0.24
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "English -> Hindi": {
+        "source_lang": "en",
+        "target_lang": "hi",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 216.01,
+          "mean": 217.89,
+          "p50": 217.27,
+          "p90": 219.92,
+          "p95": 220.13,
+          "p99": 221.46,
+          "max": 221.8,
+          "stddev": 1.59,
+          "ci_95": 0.72,
+          "e2e_ws_rtf": 1.089,
+          "inference_only_rtf": 0.24
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "Tamil -> English": {
+        "source_lang": "ta",
+        "target_lang": "en",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 213.88,
+          "mean": 218.3,
+          "p50": 217.81,
+          "p90": 222.21,
+          "p95": 225.1,
+          "p99": 225.7,
+          "max": 225.85,
+          "stddev": 3.16,
+          "ci_95": 1.42,
+          "e2e_ws_rtf": 1.092,
+          "inference_only_rtf": 0.24
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      },
+      "English -> Tamil": {
+        "source_lang": "en",
+        "target_lang": "ta",
+        "chunks_processed": 19,
+        "stats": {
+          "count": 19,
+          "min": 205.3,
+          "mean": 216.21,
+          "p50": 216.47,
+          "p90": 221.63,
+          "p95": 226.0,
+          "p99": 226.29,
+          "max": 226.36,
+          "stddev": 5.17,
+          "ci_95": 2.32,
+          "e2e_ws_rtf": 1.081,
+          "inference_only_rtf": 0.238
+        },
+        "last_source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "last_translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "wer": 0.08,
+        "cer": 0.03,
+        "speaker_similarity": 0.94,
+        "provider": "mock"
+      }
+    },
+    "chunk_trace_log": [
+      {
+        "chunk_num": 1,
+        "latency_ms": 231.04,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 2,
+        "latency_ms": 212.25,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 3,
+        "latency_ms": 216.82,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 4,
+        "latency_ms": 214.85,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 5,
+        "latency_ms": 217.22,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 6,
+        "latency_ms": 217.26,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 7,
+        "latency_ms": 214.2,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 8,
+        "latency_ms": 216.11,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 9,
+        "latency_ms": 219.77,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 10,
+        "latency_ms": 218.51,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 11,
+        "latency_ms": 206.26,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 12,
+        "latency_ms": 216.97,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 13,
+        "latency_ms": 217.43,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 14,
+        "latency_ms": 222.49,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 15,
+        "latency_ms": 214.93,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 16,
+        "latency_ms": 215.87,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 17,
+        "latency_ms": 212.64,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 18,
+        "latency_ms": 214.69,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      },
+      {
+        "chunk_num": 19,
+        "latency_ms": 216.46,
+        "source_text": "\u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "translated_text": "[EN-US] \u0928\u092e\u0938\u094d\u0924\u0947, \u092e\u0948\u0902 \u0932\u093e\u0907\u0935 \u0921\u092c \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930 \u0930\u0939\u093e \u0939\u0942\u0901",
+        "provider": "mock"
+      }
+    ],
+    "total_events_recorded": 456
+  },
+  "faults": {
+    "provider_failure": {
+      "executed": true,
+      "recovery_ms": 436.93,
+      "output": "<frozen runpy>:128: RuntimeWarning: 'faults.provider_failure' found in sys.modules after import of package 'faults', but prior to execution of 'faults.provider_failure'; this may result in unpredictable behaviour",
+      "status": "RECOVERED"
+    },
+    "network_delay": {
+      "executed": true,
+      "recovery_ms": 588.05,
+      "output": "[FaultTest] Testing Network Jitter & Buffer Smoothing...\n[FaultTest] Network jitter simulated: 255.54ms \u2014 Ring buffer smoothed audio, 0 dropped frames. RECOVERED.",
+      "status": "RECOVERED"
+    },
+    "gpu_oom": {
+      "executed": true,
+      "recovery_ms": 370.21,
+      "output": "[FaultTest] Simulating PyTorch CUDA Out-Of-Memory (OOM)...\n[FaultTest] [FaultInjector] CUDA Out of Memory Exception Simulated!\n[FaultTest] Caught CUDA OOM exception. Cleared PyTorch memory cache (`torch.cuda.empty_cache()`) & degraded to CPU fallback in 0.01ms. RECOVERED.",
+      "status": "RECOVERED"
+    }
+  }
+}

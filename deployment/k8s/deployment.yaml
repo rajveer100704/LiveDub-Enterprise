@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: livedub-enterprise-gateway
+  namespace: livedub
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: livedub-gateway
+  template:
+    metadata:
+      labels:
+        app: livedub-gateway
+    spec:
+      containers:
+      - name: gateway
+        image: livedub/gateway:1.0.0
+        ports:
+        - containerPort: 8000
+        resources:
+          limits:
+            cpu: "2"
+            memory: "4Gi"
+            nvidia.com/gpu: "1"
+          requests:
+            cpu: "500m"
+            memory: "1Gi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: livedub-gateway-service
+  namespace: livedub
+spec:
+  type: ClusterIP
+  ports:
+  - port: 8000
+    targetPort: 8000
+  selector:
+    app: livedub-gateway

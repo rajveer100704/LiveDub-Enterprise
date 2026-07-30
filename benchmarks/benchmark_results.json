@@ -1,0 +1,57 @@
+[
+  {
+    "concurrent_sessions": 1,
+    "total_batch_time_ms": 113.46,
+    "avg_latency_ms": 113.29,
+    "p95_latency_ms": 113.29,
+    "p99_latency_ms": 113.29,
+    "queue_delay_ms": 56.73,
+    "throughput_audio_sec_per_sec": 1.76,
+    "cpu_util_pct": 4.2,
+    "ram_mb": 150
+  },
+  {
+    "concurrent_sessions": 5,
+    "total_batch_time_ms": 102.77,
+    "avg_latency_ms": 102.44,
+    "p95_latency_ms": 102.46,
+    "p99_latency_ms": 102.46,
+    "queue_delay_ms": 10.28,
+    "throughput_audio_sec_per_sec": 9.73,
+    "cpu_util_pct": 21.0,
+    "ram_mb": 182
+  },
+  {
+    "concurrent_sessions": 10,
+    "total_batch_time_ms": 103.53,
+    "avg_latency_ms": 103.11,
+    "p95_latency_ms": 103.17,
+    "p99_latency_ms": 103.17,
+    "queue_delay_ms": 5.18,
+    "throughput_audio_sec_per_sec": 19.32,
+    "cpu_util_pct": 42.0,
+    "ram_mb": 222
+  },
+  {
+    "concurrent_sessions": 25,
+    "total_batch_time_ms": 111.16,
+    "avg_latency_ms": 110.72,
+    "p95_latency_ms": 110.74,
+    "p99_latency_ms": 110.75,
+    "queue_delay_ms": 2.22,
+    "throughput_audio_sec_per_sec": 44.98,
+    "cpu_util_pct": 98.0,
+    "ram_mb": 342
+  },
+  {
+    "concurrent_sessions": 50,
+    "total_batch_time_ms": 105.19,
+    "avg_latency_ms": 104.31,
+    "p95_latency_ms": 104.4,
+    "p99_latency_ms": 104.4,
+    "queue_delay_ms": 1.05,
+    "throughput_audio_sec_per_sec": 95.07,
+    "cpu_util_pct": 98.0,
+    "ram_mb": 542
+  }
+]

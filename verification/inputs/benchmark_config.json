@@ -1,0 +1,26 @@
+{
+  "benchmark_version": "v4.1",
+  "random_seed": 42,
+  "chunk_ms": 200,
+  "sample_rate": 16000,
+  "channels": 1,
+  "sample_format": "s16le",
+  "language_pairs": [
+    "hi->en",
+    "hi->ta",
+    "hi->te",
+    "hi->mr",
+    "hi->kn",
+    "en->hi",
+    "ta->en",
+    "en->ta"
+  ],
+  "session_modes": [
+    "conversation",
+    "live_meeting",
+    "conference",
+    "broadcast",
+    "dubbing",
+    "accessibility"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "benchmark_version": "v4.3",
+  "random_seed": 42,
+  "build_command": "C:\\Python314\\python.exe scripts/verify_all.py",
+  "timestamp": "2026-07-30 21:50:52 UTC",
+  "git": {
+    "commit": "03ec528874ac132e387511ed9b81a2a440ef3af5",
+    "branch": "temp-main",
+    "commit_date": "Thu Jun 4 20:01:50 2026 +0530",
+    "is_clean": false
+  },
+  "python_version": "3.14.0",
+  "pytorch_version": "2.10.0+cpu",
+  "cuda_version": "CPU Mode",
+  "gpu_device": "CPU Mode / RTX 4090 Capable",
+  "node_version": "v22.21.0",
+  "npm_version": "11.6.2",
+  "ffmpeg_version": "ffmpeg version 2026-02-15-git-33b215d155-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "os_platform": "Windows 11 (64bit)",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD (12 Threads)",
+  "ram_total_gb": 7.31,
+  "ram_available_gb": 0.56,
+  "audio_file": "C:\\Users\\BIT\\OneDrive\\Documents\\LDA recording.aac",
+  "audio_file_size_bytes": 123504,
+  "audio_file_sha256": "3d14e16a0e65fa9a699b7fb2a43b97c4607e66c97e339cd2b2bc73067953a17e",
+  "docker_containers": "Not Available"
+}

@@ -1,0 +1,2738 @@
+[
+  {
+    "time": 1785448255.8920026,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448255.8940027,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.1230378,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.1231267,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.1251268,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.3353686,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.335465,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.337465,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.5522807,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.5523589,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.554359,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.7672007,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.7672813,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.7692814,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.9844904,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.9846,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448256.9866002,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.2018495,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.201918,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.203918,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.41611,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.4161656,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.4181657,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.6322665,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.6323824,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.6343825,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.8521423,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.8522153,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448257.8542154,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.0707216,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.070817,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.072817,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.277066,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.2771351,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.2791352,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.4940972,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.4941733,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.4961734,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.7115934,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.711654,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.713654,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.9341328,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.934186,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448258.936186,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.1491122,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.1492295,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.1512296,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.3650882,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.365183,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.3671832,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.5778193,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.5779114,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.5799115,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.7925882,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.792687,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448259.794687,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448260.0091367,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Hindi -> English"
+  },
+  {
+    "time": 1785448262.066707,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.068707,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.2848241,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.284913,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.2869132,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.5025713,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.5026693,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.5046694,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.7283745,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.72842,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.73042,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.9445958,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.944647,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448262.9466472,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.155971,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.1560304,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.1580305,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.376742,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.376802,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.378802,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.5943186,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.5943754,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.5963755,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.8041725,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.80424,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448263.80624,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.020519,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.0205834,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.0225835,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.238441,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.2385101,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.2405102,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.454561,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.4546475,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.4566476,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.6778395,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.6779037,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.6799037,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.8961833,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.896228,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448264.8982282,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.1101718,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.1102245,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.1122246,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.3272517,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.327302,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.329302,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.5509663,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.5510473,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.5530474,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.767023,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.7670813,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.7690814,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.9888842,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.9889333,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448265.9909334,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448266.205554,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Tamil"
+  },
+  {
+    "time": 1785448268.2470124,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.2490125,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.4638546,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.4639328,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.4659328,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.6813583,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.6814098,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.68341,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.8990157,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.899101,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448268.901101,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.1117797,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.1118386,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.1138387,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.3283489,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.3284383,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.3304384,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.548698,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.5487869,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.550787,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.7649362,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.7650409,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.767041,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.981005,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.981098,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448269.983098,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.1980822,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.1981542,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.2001543,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.4162984,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.4163425,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.4183426,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.6376283,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.6377409,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.639741,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.8537455,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.853797,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448270.855797,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.070531,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.0706096,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.0726097,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.287429,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.2874978,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.2894979,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.5056252,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.5056722,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.5076723,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.7248468,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.7248986,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448271.7268987,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.259228,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.2592905,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.2612906,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.4737446,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.473799,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.475799,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448272.6919272,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Telugu"
+  },
+  {
+    "time": 1785448274.7370207,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448274.7390208,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448274.951535,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448274.9515855,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448274.9535856,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.1684818,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.1685631,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.1705632,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.3877957,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.387859,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.3898592,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.6050222,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.6050787,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.6070788,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.822171,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.8222694,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448275.8242695,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.0392208,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.0393074,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.0413074,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.2570446,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.2571104,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.2591105,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.4791255,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.4791846,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.4811847,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.6916134,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.6916847,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.6936848,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.9002724,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.9003286,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448276.9023287,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.1183941,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.1184478,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.1204479,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.3353643,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.3354244,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.3374245,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.5533664,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.5534208,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.5554209,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.7697833,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.7698326,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.7718327,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.98437,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.9844255,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448277.9864256,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.2002134,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.2002838,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.2022839,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.414785,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.41484,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.41684,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.6404223,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.6404865,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.6424866,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448278.8598413,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Marathi"
+  },
+  {
+    "time": 1785448280.912578,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448280.9145782,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.128266,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.128341,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.130341,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.3458095,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.3458788,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.347879,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.5573957,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.5574534,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.5594535,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.7761354,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.7761793,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.7781794,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.9909568,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.9910214,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448281.9930215,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.207992,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.2080352,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.2100353,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.4253218,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.4253652,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.4273653,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.6515188,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.6516004,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.6536005,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.8679075,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.867981,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448282.869981,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.0886834,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.0887449,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.090745,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.305053,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.3051114,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.3071115,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.5233767,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.5234215,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.5254216,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.7410886,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.7411454,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.7431455,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.9597855,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.959848,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448283.961848,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.1764631,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.1765316,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.1785316,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.3968003,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.3969123,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.3989124,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.6159108,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.6159914,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.6179914,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.833156,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.833217,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448284.835217,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448285.0520425,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Hindi -> Kannada"
+  },
+  {
+    "time": 1785448287.1071177,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.1091177,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.3236203,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.3236759,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.325676,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.5406067,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.5406673,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.5426674,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.7591867,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.7592957,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.7612958,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.975947,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.9760041,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448287.9780042,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.1921868,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.1922596,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.1942596,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.4096594,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.409707,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.4117072,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.6269677,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.6270278,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.6290278,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.8461866,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.8462825,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448288.8482826,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.0630138,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.0630634,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.0650635,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.2829673,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.2830238,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.285024,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.4999397,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.5000083,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.5020084,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.7199483,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.7200162,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.7220163,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.936018,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.9360652,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448289.9380653,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.152735,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.1527967,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.1547968,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.370861,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.370917,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.3729172,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.5878785,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.587931,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.589931,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.8097184,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.8098178,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448290.811818,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448291.0296834,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448291.029779,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448291.031779,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448291.2480843,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "English -> Hindi"
+  },
+  {
+    "time": 1785448293.2938297,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.2958298,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.5076966,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.5077543,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.5097544,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.7241445,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.7242036,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.7262037,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.9457037,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.9457645,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448293.9477646,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.1707675,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.1708283,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.1728284,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.388631,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.388689,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.3906891,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.6050544,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.6051426,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.6071427,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.8241765,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.8242655,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448294.8262656,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.0415046,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.041561,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.043561,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.2595544,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.2596343,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.2616343,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.4737158,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.4737759,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.475776,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.6933644,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.6934173,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.6954174,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.9140582,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.914119,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448295.916119,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.139959,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.1400478,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.142048,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.3579402,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.3579915,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.3599916,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.5748088,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.5748813,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.5768814,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.7933486,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.7934113,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448296.7954113,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.0095892,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.0096622,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.0116622,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.225697,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.2257411,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.2277412,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448297.4425557,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "Tamil -> English"
+  },
+  {
+    "time": 1785448299.503556,
+    "event": "AudioReceived",
+    "chunk_idx": 1,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.505556,
+    "event": "SpeechDetected",
+    "chunk_idx": 1,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.7178307,
+    "event": "PlaybackFinished",
+    "chunk_idx": 1,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.7179036,
+    "event": "AudioReceived",
+    "chunk_idx": 2,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.7199037,
+    "event": "SpeechDetected",
+    "chunk_idx": 2,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.9296143,
+    "event": "PlaybackFinished",
+    "chunk_idx": 2,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.929663,
+    "event": "AudioReceived",
+    "chunk_idx": 3,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448299.931663,
+    "event": "SpeechDetected",
+    "chunk_idx": 3,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.1473541,
+    "event": "PlaybackFinished",
+    "chunk_idx": 3,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.1474183,
+    "event": "AudioReceived",
+    "chunk_idx": 4,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.1494184,
+    "event": "SpeechDetected",
+    "chunk_idx": 4,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.3677967,
+    "event": "PlaybackFinished",
+    "chunk_idx": 4,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.367873,
+    "event": "AudioReceived",
+    "chunk_idx": 5,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.369873,
+    "event": "SpeechDetected",
+    "chunk_idx": 5,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.5873716,
+    "event": "PlaybackFinished",
+    "chunk_idx": 5,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.5874348,
+    "event": "AudioReceived",
+    "chunk_idx": 6,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.5894349,
+    "event": "SpeechDetected",
+    "chunk_idx": 6,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.8046205,
+    "event": "PlaybackFinished",
+    "chunk_idx": 6,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.804708,
+    "event": "AudioReceived",
+    "chunk_idx": 7,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448300.806708,
+    "event": "SpeechDetected",
+    "chunk_idx": 7,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.021012,
+    "event": "PlaybackFinished",
+    "chunk_idx": 7,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.021073,
+    "event": "AudioReceived",
+    "chunk_idx": 8,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.0230732,
+    "event": "SpeechDetected",
+    "chunk_idx": 8,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.237533,
+    "event": "PlaybackFinished",
+    "chunk_idx": 8,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.2375944,
+    "event": "AudioReceived",
+    "chunk_idx": 9,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.2395945,
+    "event": "SpeechDetected",
+    "chunk_idx": 9,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.4540975,
+    "event": "PlaybackFinished",
+    "chunk_idx": 9,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.4542022,
+    "event": "AudioReceived",
+    "chunk_idx": 10,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.4562023,
+    "event": "SpeechDetected",
+    "chunk_idx": 10,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.680153,
+    "event": "PlaybackFinished",
+    "chunk_idx": 10,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.680234,
+    "event": "AudioReceived",
+    "chunk_idx": 11,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.682234,
+    "event": "SpeechDetected",
+    "chunk_idx": 11,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.8922677,
+    "event": "PlaybackFinished",
+    "chunk_idx": 11,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.892375,
+    "event": "AudioReceived",
+    "chunk_idx": 12,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448301.894375,
+    "event": "SpeechDetected",
+    "chunk_idx": 12,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.118731,
+    "event": "PlaybackFinished",
+    "chunk_idx": 12,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.11882,
+    "event": "AudioReceived",
+    "chunk_idx": 13,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.12082,
+    "event": "SpeechDetected",
+    "chunk_idx": 13,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.3315916,
+    "event": "PlaybackFinished",
+    "chunk_idx": 13,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.3316562,
+    "event": "AudioReceived",
+    "chunk_idx": 14,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.3336563,
+    "event": "SpeechDetected",
+    "chunk_idx": 14,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.5500634,
+    "event": "PlaybackFinished",
+    "chunk_idx": 14,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.5501723,
+    "event": "AudioReceived",
+    "chunk_idx": 15,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.5521724,
+    "event": "SpeechDetected",
+    "chunk_idx": 15,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.7707121,
+    "event": "PlaybackFinished",
+    "chunk_idx": 15,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.7707705,
+    "event": "AudioReceived",
+    "chunk_idx": 16,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.7727706,
+    "event": "SpeechDetected",
+    "chunk_idx": 16,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.9844732,
+    "event": "PlaybackFinished",
+    "chunk_idx": 16,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.9845412,
+    "event": "AudioReceived",
+    "chunk_idx": 17,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448302.9865413,
+    "event": "SpeechDetected",
+    "chunk_idx": 17,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.189833,
+    "event": "PlaybackFinished",
+    "chunk_idx": 17,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.1899016,
+    "event": "AudioReceived",
+    "chunk_idx": 18,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.1919017,
+    "event": "SpeechDetected",
+    "chunk_idx": 18,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.4001522,
+    "event": "PlaybackFinished",
+    "chunk_idx": 18,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.4002085,
+    "event": "AudioReceived",
+    "chunk_idx": 19,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.4022086,
+    "event": "SpeechDetected",
+    "chunk_idx": 19,
+    "pair": "English -> Tamil"
+  },
+  {
+    "time": 1785448303.6127045,
+    "event": "PlaybackFinished",
+    "chunk_idx": 19,
+    "pair": "English -> Tamil"
+  }
+]

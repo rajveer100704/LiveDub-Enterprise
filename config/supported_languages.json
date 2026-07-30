@@ -1,0 +1,182 @@
+{
+  "languages": [
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "flag": "🇮🇳",
+      "bcp47": "hi-IN",
+      "script": "Devanagari",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["hi-IN"]
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "flag": "🇬🇧",
+      "bcp47": "en-US",
+      "script": "Latin",
+      "voices": ["natural_female", "natural_male", "clone_speaker", "custom"],
+      "dialect_variants": ["en-US", "en-GB", "en-AU"]
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "flag": "🇮🇳",
+      "bcp47": "ta-IN",
+      "script": "Tamil",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["ta-IN"]
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "flag": "🇮🇳",
+      "bcp47": "te-IN",
+      "script": "Telugu",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["te-IN"]
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "flag": "🇮🇳",
+      "bcp47": "mr-IN",
+      "script": "Devanagari",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["mr-IN"]
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "flag": "🇮🇳",
+      "bcp47": "kn-IN",
+      "script": "Kannada",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["kn-IN"]
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "flag": "🇮🇳",
+      "bcp47": "bn-IN",
+      "script": "Bengali",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["bn-IN"]
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "flag": "🇮🇳",
+      "bcp47": "ml-IN",
+      "script": "Malayalam",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["ml-IN"]
+    },
+    {
+      "code": "pa",
+      "name": "Punjabi",
+      "flag": "🇮🇳",
+      "bcp47": "pa-IN",
+      "script": "Gurmukhi",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["pa-IN"]
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "flag": "🇮🇳",
+      "bcp47": "gu-IN",
+      "script": "Gujarati",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["gu-IN"]
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "flag": "🇵🇰",
+      "bcp47": "ur-PK",
+      "script": "Nastaliq",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["ur-PK"]
+    },
+    {
+      "code": "zh",
+      "name": "Mandarin",
+      "flag": "🇨🇳",
+      "bcp47": "zh-CN",
+      "script": "Simplified",
+      "voices": ["natural_female", "natural_male", "clone_speaker"],
+      "dialect_variants": ["zh-CN"]
+    }
+  ],
+  "session_modes": {
+    "conversation": {
+      "name": "Conversation",
+      "description": "Ultra low-latency interactive voice agent continuous stream",
+      "latency_target_ms": 300,
+      "chunk_ms": 200,
+      "vad": "aggressive",
+      "batching": false,
+      "fan_out": false
+    },
+    "live_meeting": {
+      "name": "Live Meeting",
+      "description": "Multi-speaker meeting translation with turn detection",
+      "latency_target_ms": 500,
+      "chunk_ms": 300,
+      "vad": "turn_detect",
+      "batching": false,
+      "fan_out": false
+    },
+    "conference": {
+      "name": "Conference",
+      "description": "Single speaker broadcast fan-out to N simultaneous target languages",
+      "latency_target_ms": 600,
+      "chunk_ms": 300,
+      "vad": "standard",
+      "batching": false,
+      "fan_out": true
+    },
+    "broadcast": {
+      "name": "Broadcast",
+      "description": "One-way high-fidelity audio dubbing with quality priority buffer",
+      "latency_target_ms": 800,
+      "chunk_ms": 500,
+      "vad": "standard",
+      "batching": false,
+      "fan_out": true
+    },
+    "dubbing": {
+      "name": "Dubbing",
+      "description": "Offline media file dubbing with batch inference & perfect lip sync",
+      "latency_target_ms": 9999,
+      "chunk_ms": 1000,
+      "vad": "file",
+      "batching": true,
+      "fan_out": false
+    },
+    "accessibility": {
+      "name": "Accessibility",
+      "description": "Subtitles & captioning focus with optional high-clarity TTS",
+      "latency_target_ms": 1000,
+      "chunk_ms": 200,
+      "vad": "tolerant",
+      "batching": false,
+      "fan_out": false
+    }
+  },
+  "voice_profiles": [
+    { "id": "natural_female", "name": "Natural Female", "icon": "female" },
+    { "id": "natural_male", "name": "Natural Male", "icon": "male" },
+    { "id": "clone_speaker", "name": "Clone Speaker", "icon": "sparkles" },
+    { "id": "custom", "name": "Custom Voice", "icon": "user" },
+    { "id": "provider_default", "name": "Provider Default", "icon": "cpu" }
+  ],
+  "feature_flags": {
+    "multitarget": true,
+    "replay": true,
+    "voice_clone": true,
+    "provider_router": true,
+    "auto_detect": true
+  }
+}
